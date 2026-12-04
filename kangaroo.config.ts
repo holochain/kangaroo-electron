@@ -13,29 +13,29 @@ export default defineConfig({
   bootstrapUrl: 'https://dev-test-bootstrap2.holochain.org/',
   relayUrl: 'https://dev-test-bootstrap2.holochain.org/',
   bins: {
-    holochainVersion: '0.7.1',
+    holochainVersion: '0.7.2',
     holochain: {
       sha256: {
         'x86_64-unknown-linux-gnu':
-          '0c14700874349c8417c4bfebfe845e7ab036757442e4388e50dd622bb3c89974',
+          '7db9c857fe06beae6eb81491bfbbd2f09aa1c8d540f86b8fe78d2bfc29acc3c2',
         'aarch64-unknown-linux-gnu':
-          'dcf9ad7f90ae32b2a3dab6b6bae560760403c5bba94d7c02da608930c42cb2fa',
+          '99faf5ef94a92688ec376ef943dff065fdbe16194dc5784bfe3cbc38e081d5fe',
         'x86_64-pc-windows-msvc.exe':
-          '59261119a3ad3e51cd33d996be3110d39a5c4d1cc7c34c173a28efec137bb5b1',
-        'x86_64-apple-darwin': '9fcbcb770ef7d60bd6c6a8ca94a4a715ffd24d8b4daf43fb1b76a162b0493a40',
-        'aarch64-apple-darwin': '5a2a4b1db5e2aa2cfa6b2b480c12633de92a20850852a2c58a97721a19771ad6',
+          '42f93e6af4edca7b92a15d8c89371a6b46558d2a6f7c8d2e6b313f78aeea9d2f',
+        'x86_64-apple-darwin': '5bec41bd14d7cbc52743db06375264aa935c5cc53d4ee7b2ea6016d7dd12bb74',
+        'aarch64-apple-darwin': 'aa9399112826bf734875572b990d2f66e74eafe4118a0290936c753ed5a8be79',
       },
     },
     lair: {
       sha256: {
         'x86_64-unknown-linux-gnu':
-          '87c7a02556d47d950f0d4284bfdb4e37737b0bc98afe038955817793606d669a',
+          '1726e5a1c5061779cfc11a1cb2b3348456b72b94af38fd357ffb07c275ec0496',
         'aarch64-unknown-linux-gnu':
-          '69a96c3b06eec29a288f04ecf0210bb281697423a3ee10bc393ceea0d712c823',
+          'a2d0a171752508b3598a8a7511d36a6f69826e688192c8412a201374ddc0dca4',
         'x86_64-pc-windows-msvc.exe':
-          '16750b08e5ddd50a04f493142bc85b33cc6bfaf0ef7c7fe9cb215129787a923f',
-        'x86_64-apple-darwin': '34a40c1b4324801db1c028dafaf82ea3276c808971c6ad1830fcf445e6f35419',
-        'aarch64-apple-darwin': '1e074d8587b8bc2125d9a379a443c27363b8e60955cad5faa8638d653dd19289',
+          '4ddee82906c70847d1c2682c6f96b8b8d353bd51060ce7531078cd7d7e8f1d00',
+        'x86_64-apple-darwin': '5119e56a8e57aef932d0287b6a0cc11141fc254425f91da49265151559c0e555',
+        'aarch64-apple-darwin': '876522fb26869a08c0e3a9b8c94286c11ddabdef7732bb4815e42d2549e44159',
       },
     },
   },
