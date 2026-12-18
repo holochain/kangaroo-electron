@@ -13,17 +13,17 @@ export default defineConfig({
   bootstrapUrl: 'https://dev-test-bootstrap2.holochain.org/',
   relayUrl: 'https://dev-test-bootstrap2.holochain.org/',
   bins: {
-    holochainVersion: '0.7.2',
+    holochainVersion: '0.7.3-rc.0',
     holochain: {
       sha256: {
         'x86_64-unknown-linux-gnu':
-          '7db9c857fe06beae6eb81491bfbbd2f09aa1c8d540f86b8fe78d2bfc29acc3c2',
+          '1728b442400ff7b1e0276817d8990cc019b7ddb3e1eff50261835aa79b2f712b',
         'aarch64-unknown-linux-gnu':
-          '99faf5ef94a92688ec376ef943dff065fdbe16194dc5784bfe3cbc38e081d5fe',
+          '93d5402931054f326acf5295cf81b30ebd157214aadd9e348aeb784ca92650a1',
         'x86_64-pc-windows-msvc.exe':
-          '42f93e6af4edca7b92a15d8c89371a6b46558d2a6f7c8d2e6b313f78aeea9d2f',
-        'x86_64-apple-darwin': '5bec41bd14d7cbc52743db06375264aa935c5cc53d4ee7b2ea6016d7dd12bb74',
-        'aarch64-apple-darwin': 'aa9399112826bf734875572b990d2f66e74eafe4118a0290936c753ed5a8be79',
+          '6ace272c4c5ed6a9700ea43e319067aea947859c59be5755a691e50ead83607f',
+        'x86_64-apple-darwin': '23257ae79a512c25a1bd246f579cb3f12f606e5c540e1d4ca7a1bc37c2d39d3a',
+        'aarch64-apple-darwin': '4450ee7b5748f9b23d58a69bbab95a2a0746a8ce0b666dfd9938b1f160aeffe8',
       },
     },
     lair: {
